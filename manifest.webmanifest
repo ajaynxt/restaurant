@@ -1,0 +1,9 @@
+{
+  "name": "Aranya Table",
+  "short_name": "Aranya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17110d",
+  "theme_color": "#b97842",
+  "description": "Modern Indian restaurant and private dining concept."
+}

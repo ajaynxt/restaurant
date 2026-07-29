@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aranya Table | Modern Indian Restaurant & Private Dining</title>
+  <meta name="description" content="A premium photo-first restaurant concept with menu filters, table reservations, private dining, catering and WhatsApp enquiries.">
+  <meta name="keywords" content="restaurant website, cafe website, private dining website, food menu website, AJAYNXT">
+  <meta name="author" content="AJAYNXT">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#17110d">
+  <link rel="canonical" href="https://restaurant.ajaynxt.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aranya Table">
+  <meta property="og:description" content="Modern Indian dining, seasonal plates and private experiences.">
+  <meta property="og:url" content="https://restaurant.ajaynxt.com/">
+  <meta property="og:image" content="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://restaurant.ajaynxt.com/#website",
+        "url":"https://restaurant.ajaynxt.com/",
+        "name":"Aranya Table",
+        "publisher":{"@id":"https://restaurant.ajaynxt.com/#restaurant"}
+      },
+      {
+        "@type":"Restaurant",
+        "@id":"https://restaurant.ajaynxt.com/#restaurant",
+        "name":"Aranya Table",
+        "url":"https://restaurant.ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "priceRange":"₹₹₹",
+        "servesCuisine":["Modern Indian","Vegetarian","Seasonal"],
+        "acceptsReservations":"True",
+        "areaServed":"India",
+        "openingHoursSpecification":[
+          {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"12:00","closes":"23:00"},
+          {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"11:30","closes":"23:30"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="notice-bar">
+  <div class="shell"><span>Concept restaurant · Replace availability, menu and policies with verified details</span><button id="noticeClose" aria-label="Close notice">×</button></div>
+</div>
+
+<header class="site-header">
+  <div class="shell nav">
+    <a class="brand" href="#home" aria-label="Aranya Table home">
+      <span class="brand-mark">A</span>
+      <span><strong>ARANYA TABLE</strong><small>MODERN INDIAN DINING</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-expanded="false">Menu</button>
+    <nav id="navLinks">
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#private">Private Dining</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reservation">Reserve</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#reservation">Reserve a Table</a>
+  </div>
+</header>
+
+<aside class="customizer">
+  <button class="customizer-toggle" id="customizerToggle">Customize</button>
+  <div class="customizer-panel" id="customizerPanel">
+    <section><h3>Hero Styles</h3><div class="style-list" id="styleList"></div></section>
+    <section>
+      <h3>Color Library</h3>
+      <input id="colorSearch" type="search" placeholder="Search color or enter #HEX">
+      <div class="color-list" id="colorList"></div>
+      <div class="control-grid"><input id="colorPicker" type="color" value="#b97842"><button id="lockColor">Lock Color</button></div>
+    </section>
+    <section><h3>Text Library</h3><div class="text-list" id="textList"></div><button class="wide-control" id="lockText">Lock Text</button></section>
+    <section>
+      <h3>Font Library</h3>
+      <input id="fontSearch" type="search" placeholder="Search font">
+      <select id="fontSelect">
+        <option value="Inter, Arial, sans-serif">Inter</option>
+        <option value="Manrope, Arial, sans-serif">Manrope</option>
+        <option value="Georgia, serif">Georgia</option>
+        <option value="'Times New Roman', serif">Times New Roman</option>
+        <option value="'Trebuchet MS', Arial, sans-serif">Trebuchet</option>
+        <option value="Arial, sans-serif">Arial</option>
+      </select>
+      <button class="wide-control" id="lockFont">Lock Font</button>
+    </section>
+    <section class="control-grid"><button id="themeToggle">Light Mode</button><button id="autoToggle">Pause Auto</button></section>
+  </div>
+</aside>
+
+<main id="main">
+  <section class="hero hero-01" id="home">
+    <div class="hero-image" id="heroImage"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content shell">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroKicker">Seasonal Plates · Warm Hospitality</span>
+        <h1 id="heroTitle">Food Worth Slowing Down For.</h1>
+        <p id="heroText">Modern Indian cooking shaped by season, place and memory.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#menu">View Menu</a>
+          <a class="button outline" href="#reservation">Reserve a Table</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-style-bar">
+      <button id="previousStyle" aria-label="Previous hero">‹</button>
+      <div id="styleDots"></div>
+      <button id="nextStyle" aria-label="Next hero">›</button>
+      <span id="styleName">01 · Signature Plate</span>
+    </div>
+  </section>
+
+  <section class="service-strip">
+    <div class="shell"><span>Lunch & Dinner</span><span>Vegetarian Options</span><span>Private Dining</span><span>Takeaway Enquiry</span><span>Event Catering</span></div>
+  </section>
+
+  <section class="section shell" id="menu">
+    <div class="section-heading reveal">
+      <div><span class="eyebrow">Food Menu</span><h2>Browse by course, preference and mood</h2></div>
+      <p>Dietary tags and clear descriptions help guests choose before arriving.</p>
+    </div>
+
+    <div class="menu-controls reveal">
+      <input id="menuSearch" type="search" placeholder="Search dishes or ingredients">
+      <select id="courseFilter"><option value="All">All Courses</option><option>Small Plates</option><option>Mains</option><option>Rice & Bread</option><option>Desserts</option><option>Beverages</option></select>
+      <select id="dietFilter"><option value="All">All Preferences</option><option>Vegetarian</option><option>Vegan</option><option>Gluten-aware</option><option>Contains Nuts</option></select>
+      <select id="menuSort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name</option></select>
+    </div>
+
+    <div class="result-bar reveal"><span id="dishCount">12 dishes</span><button id="clearMenuFilters">Clear Filters</button></div>
+    <div class="dish-grid" id="dishGrid"></div>
+  </section>
+
+  <section class="section signature-section">
+    <div class="signature-photo"></div>
+    <div class="shell signature-grid">
+      <div class="signature-copy reveal">
+        <span class="eyebrow">Signature Experience</span>
+        <h2>Let the kitchen choose the rhythm</h2>
+        <p>A seasonal tasting menu can be presented with number of courses, dietary adaptability, duration and advance-booking requirements.</p>
+        <div class="signature-facts"><span>6-course concept menu</span><span>Vegetarian adaptation</span><span>Approximately 2 hours</span><span>Advance confirmation</span></div>
+        <a class="button primary" href="#reservation">Ask About the Tasting Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section experience-section" id="experience">
+    <div class="shell experience-grid">
+      <div class="experience-photo reveal"></div>
+      <div class="reveal">
+        <span class="eyebrow">The Dining Room</span>
+        <h2>A relaxed room with thoughtful service</h2>
+        <p>Show seating style, accessibility, music level, dress expectations and the pace of the experience clearly.</p>
+        <div class="experience-points"><span>Indoor dining room</span><span>Quiet corner seating</span><span>Celebration tables</span><span>Dietary discussion</span><span>Wheelchair access note</span><span>Parking guidance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section chef-section">
+    <div class="shell chef-grid">
+      <div class="reveal">
+        <span class="eyebrow">From the Kitchen</span>
+        <h2>Ingredients lead. Technique follows.</h2>
+        <p>The chef story should focus on real experience, sourcing philosophy and food direction without invented awards.</p>
+        <div class="chef-notes">
+          <article><b>01</b><span>Season-led menu planning</span></article>
+          <article><b>02</b><span>Regional flavour references</span></article>
+          <article><b>03</b><span>Clear dietary communication</span></article>
+          <article><b>04</b><span>Low-waste kitchen habits</span></article>
+        </div>
+      </div>
+      <div class="chef-photo reveal"></div>
+    </div>
+  </section>
+
+  <section class="section private-section" id="private">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Private Dining & Events</span><h2>Celebrate without guessing the details</h2></div>
+        <p>Capacity, menu format, minimum spend, timing, decoration rules and cancellation terms belong in the enquiry flow.</p>
+      </div>
+      <div class="private-grid">
+        <article class="private-card p1 reveal"><div><span>Private Room</span><h3>Intimate Dinner</h3><p>Concept setup for family dinners, proposals and small celebrations.</p><button data-event="Intimate Private Dinner">Request Details</button></div></article>
+        <article class="private-card p2 reveal"><div><span>Chef’s Table</span><h3>Kitchen-Led Evening</h3><p>A guided seasonal menu with direct interaction around the food.</p><button data-event="Chef's Table">Request Details</button></div></article>
+        <article class="private-card p3 reveal"><div><span>Off-site</span><h3>Event Catering</h3><p>A structured enquiry for guest count, venue, service style and menu needs.</p><button data-event="Event Catering">Request Details</button></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery-section" id="gallery">
+    <div class="shell">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">Gallery</span><h2>Food, room, service and atmosphere</h2></div>
+        <p>A complete gallery helps guests understand the experience, not only individual dishes.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="section takeaway-section">
+    <div class="shell takeaway-grid">
+      <div class="reveal">
+        <span class="eyebrow">Takeaway & Catering</span>
+        <h2>Share the occasion and guest count</h2>
+        <p>The concept enquiry opens WhatsApp with the key details organised.</p>
+      </div>
+      <form class="takeaway-form reveal" id="takeawayForm">
+        <label>Name<input name="name" required></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Request Type<select name="type"><option>Takeaway Order</option><option>Office Meal</option><option>Event Catering</option><option>Celebration Menu</option></select></label>
+        <label>Guest Count<input name="guests" inputmode="numeric" placeholder="e.g. 20"></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label>Preferred Time<input name="time" type="time"></label>
+        <label class="full">Food Preferences<textarea name="notes" rows="4" placeholder="Vegetarian, allergies, service style or menu ideas"></textarea></label>
+        <button class="button primary full" type="submit">Enquire on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section reservation-section" id="reservation">
+    <div class="shell reservation-grid">
+      <div class="reveal">
+        <span class="eyebrow">Reserve a Table</span>
+        <h2>Choose a date, party size and useful time window</h2>
+        <p>The demo form creates a WhatsApp reservation request. It does not confirm a table automatically.</p>
+        <div class="hours-list">
+          <span><b>Mon–Fri</b> 12:00 PM–11:00 PM</span>
+          <span><b>Sat–Sun</b> 11:30 AM–11:30 PM</span>
+          <span><b>Last kitchen order</b> 10:15 PM</span>
+        </div>
+      </div>
+      <form class="reservation-form reveal" id="reservationForm">
+        <label>Full Name<input name="name" required></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label>Party Size<select name="party"><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7+ Guests</option></select></label>
+        <label>Preferred Time<select name="time"><option>12:00 PM–2:00 PM</option><option>2:00 PM–4:00 PM</option><option>6:00 PM–8:00 PM</option><option>8:00 PM–10:00 PM</option></select></label>
+        <label>Occasion<select name="occasion"><option>Regular Dining</option><option>Birthday</option><option>Anniversary</option><option>Business Meal</option><option>Proposal</option></select></label>
+        <label class="full">Notes<textarea name="notes" rows="4" placeholder="Dietary needs, accessibility, child seating or celebration details"></textarea></label>
+        <button class="button primary full" type="submit">Request Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section location-section">
+    <div class="shell location-grid">
+      <article class="location-card reveal">
+        <span class="eyebrow">Visit</span>
+        <h2>Make arrival simple</h2>
+        <p>Replace this block with the verified address, Google Business Profile, directions, parking and public-transport information.</p>
+        <div class="visit-list"><span><b>Phone</b> +91 99295 62585</span><span><b>Lunch</b> From 12:00 PM</span><span><b>Dinner</b> From 6:00 PM</span></div>
+        <a class="button primary" href="https://wa.me/919929562585">Ask for Directions</a>
+      </article>
+      <div class="map-art reveal"><i></i><i></i><i></i><b>ARANYA TABLE</b></div>
+    </div>
+  </section>
+
+  <section class="section faq-section">
+    <div class="shell faq-grid">
+      <div class="reveal"><span class="eyebrow">Frequently Asked</span><h2>Questions before the visit</h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Is a reservation confirmed immediately?</summary><p>No. This concept form sends a request. A production website should show confirmed, waitlisted or unavailable status clearly.</p></details>
+        <details><summary>Can dietary needs be accommodated?</summary><p>The restaurant should confirm ingredient and cross-contact information directly. Guests should mention allergies when booking and again on arrival.</p></details>
+        <details><summary>Is there a cancellation policy?</summary><p>Private dining, special menus and large groups should have clear deposit, cancellation and late-arrival terms.</p></details>
+        <details><summary>Are the menu, prices and restaurant details real?</summary><p>No. This is a portfolio concept. Replace every dish, price, image, capacity and policy with verified client information.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="shell contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Built by AJAYNXT</span>
+        <h2>Turn food discovery into table reservations</h2>
+        <p>This showcase combines a cinematic first impression with practical menu, event and booking flows.</p>
+        <div class="contact-points"><span>Restaurant websites</span><span>Café and cloud-kitchen sites</span><span>Chef and catering portfolios</span></div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Restaurant / Brand<input name="business"></label>
+        <label>Phone / WhatsApp<input name="phone" inputmode="tel" required></label>
+        <label>Business Type<select name="type"><option>Restaurant</option><option>Café</option><option>Cloud Kitchen</option><option>Catering</option><option>Chef Portfolio</option></select></label>
+        <label class="full">Requirement<textarea name="message" rows="5"></textarea></label>
+        <button class="button primary full" type="submit">Send Website Enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell footer-grid">
+    <div><a class="brand" href="#home"><span class="brand-mark">A</span><span><strong>ARANYA TABLE</strong><small>MODERN INDIAN DINING</small></span></a><p>Photo-first restaurant website concept by AJAYNXT.</p></div>
+    <div><strong>Explore</strong><a href="#menu">Menu</a><a href="#private">Private Dining</a><a href="#reservation">Reserve</a></div>
+    <div><strong>AJAYNXT</strong><a href="https://ajaynxt.com">ajaynxt.com</a><a href="tel:+919929562585">+91 99295 62585</a></div>
+  </div>
+  <div class="shell footer-bottom">Concept content only. Replace menu, prices, availability, address, capacity and policies with verified client information.</div>
+</footer>
+
+<div class="mobile-actions"><a href="tel:+919929562585">Call</a><a href="#menu">Menu</a><a href="https://wa.me/919929562585">WhatsApp</a><a href="#reservation">Reserve</a></div>
+
+<div class="modal" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="dishModalClose">×</button>
+    <div class="modal-image" id="dishModalImage"></div>
+    <div class="modal-copy">
+      <span class="eyebrow" id="dishModalCourse"></span>
+      <h2 id="dishModalTitle"></h2>
+      <p id="dishModalDesc"></p>
+      <div id="dishModalTags"></div>
+      <strong id="dishModalPrice"></strong>
+      <button class="button primary" id="dishEnquiryButton">Ask About This Dish</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
